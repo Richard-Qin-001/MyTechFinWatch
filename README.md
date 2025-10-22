@@ -4,7 +4,7 @@ While working on my project, the Coca Cola Stock Analysis, I'm not satisfied wit
 ## 2.Enviroment
 I use PyTorch to program this project. Please run the following commands in your Windows Terminal(Anaconda Prompt prefered)(CUDA prefered)
 ```bash
-pip install torch matplotlib numpy pandas pillow torch torchvision yfinance
+pip install matplotlib numpy pandas pillow torch torchvision yfinance sec_edgar_downloader requests
 ```
 Please make sure your computor run the correct edition.
 ## 3.Preview
